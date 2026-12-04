@@ -1,11 +1,1225 @@
 {
-  "generated": "2026-12-03T11:58:49.583196+00:00",
+  "generated": "2026-12-04T07:46:08.754346+00:00",
   "source_status": {
     "police": "live",
     "fire": "live"
   },
   "retention_hours": 24,
   "incidents": [
+    {
+      "id": "tps_50da5b25ce26",
+      "source": "police",
+      "lat": 43.645749591528634,
+      "lng": -79.42835882387911,
+      "type": "SEEAM",
+      "type_plain": "See Ambulance (medical assist request)",
+      "severity": "low",
+      "division": "D14",
+      "location": "LN E DUFFERIN N ALMA - DUFFERIN ST",
+      "ts": "2026-12-04T07:20:06+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_80984e9d29e8",
+      "source": "police",
+      "lat": 43.68682323947545,
+      "lng": -79.59557072612607,
+      "type": "PIACC",
+      "type_plain": "Personal Injury Accident",
+      "severity": "low",
+      "division": "HP",
+      "location": "DIXON RD - CARLINGVIEW DR",
+      "ts": "2026-12-04T07:16:43+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_0a9cb3b90725",
+      "source": "police",
+      "lat": 43.77673067325391,
+      "lng": -79.25053025721063,
+      "type": "ASS",
+      "type_plain": "Assault",
+      "severity": "high",
+      "division": "D43",
+      "location": "CONSILIUM PL - EAST HIGHLAND CREEK",
+      "ts": "2026-12-04T07:12:19+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_7aa4a5300c92",
+      "source": "police",
+      "lat": 43.76946486269144,
+      "lng": -79.49624269492912,
+      "type": "IMPDR",
+      "type_plain": "Impaired Driver",
+      "severity": "low",
+      "division": "D31",
+      "location": "JACK WIGGINS LANE - ASSINIBOINE RD",
+      "ts": "2026-12-04T07:07:40+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_55eb4afc0844",
+      "source": "police",
+      "lat": 43.70416351259138,
+      "lng": -79.39780334808583,
+      "type": "DIS",
+      "type_plain": "Disturbance",
+      "severity": "medium",
+      "division": "D53",
+      "location": "YONGE ST - BERWICK AVE",
+      "ts": "2026-12-04T07:06:07+00:00",
+      "related": [],
+      "camera": {
+        "name": "Yonge St & Berwick Ave",
+        "src": "city",
+        "distance_m": 19,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8232.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_1c154159fa59",
+      "source": "police",
+      "lat": 43.65989239899617,
+      "lng": -79.39035214362231,
+      "type": "FTRPD",
+      "type_plain": "FTRPD",
+      "severity": "low",
+      "division": "D52",
+      "location": "COLLEGE ST - UNIVERSITY AVE",
+      "ts": "2026-12-04T07:05:12+00:00",
+      "related": [],
+      "camera": {
+        "name": "University Ave & College St",
+        "src": "city",
+        "distance_m": 33,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8038.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_efa17330a493",
+      "source": "police",
+      "lat": 43.59287506886679,
+      "lng": -79.54057373861555,
+      "type": "INDEX",
+      "type_plain": "INDEX",
+      "severity": "low",
+      "division": "D22",
+      "location": "BROWN'S LINE - THIRTY NINTH ST",
+      "ts": "2026-12-04T07:04:34+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_3f1774451afe",
+      "source": "police",
+      "lat": 43.63262627450439,
+      "lng": -79.42487972527528,
+      "type": "HAZ",
+      "type_plain": "Hazard",
+      "severity": "low",
+      "division": "HP",
+      "location": "GARDINER XWY E - DUFFERIN ST",
+      "ts": "2026-12-04T07:00:32+00:00",
+      "related": [],
+      "camera": {
+        "name": "Dufferin St & Saskatchewan Rd / British Columbia Rd",
+        "src": "city",
+        "distance_m": 8,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8241.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_7707bed6ecdf",
+      "source": "police",
+      "lat": 43.66244530499301,
+      "lng": -79.35134917183309,
+      "type": "PIACC",
+      "type_plain": "Personal Injury Accident",
+      "severity": "low",
+      "division": "HP",
+      "location": "BROADVIEW AVE - DUNDAS ST E",
+      "ts": "2026-12-04T06:51:17+00:00",
+      "related": [
+        {
+          "id": "tps_71b593a7f958",
+          "distance_m": 0,
+          "minutes_apart": 13
+        },
+        {
+          "id": "tps_53ae8b9aab17",
+          "distance_m": 581,
+          "minutes_apart": 3
+        }
+      ],
+      "camera": {
+        "name": "Broadview Ave & Dundas St E",
+        "src": "city",
+        "distance_m": 14,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8211.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_74456911f752",
+      "source": "police",
+      "lat": 43.699819565376735,
+      "lng": -79.51535685283757,
+      "type": "UNKTR",
+      "type_plain": "Unknown Trouble",
+      "severity": "low",
+      "division": "D12",
+      "location": "WRIGHT AVE - BELLEVUE CRES",
+      "ts": "2026-12-04T06:51:05+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_53ae8b9aab17",
+      "source": "police",
+      "lat": 43.659772099009096,
+      "lng": -79.35755976384044,
+      "type": "IMPDR",
+      "type_plain": "Impaired Driver",
+      "severity": "low",
+      "division": "D51",
+      "location": "RIVER ST - LABATT AVE",
+      "ts": "2026-12-04T06:48:12+00:00",
+      "related": [
+        {
+          "id": "tps_7707bed6ecdf",
+          "distance_m": 581,
+          "minutes_apart": 3
+        },
+        {
+          "id": "tps_71b593a7f958",
+          "distance_m": 581,
+          "minutes_apart": 10
+        }
+      ]
+    },
+    {
+      "id": "tps_e9ac31a0283e",
+      "source": "police",
+      "lat": 43.80297014085433,
+      "lng": -79.27776752501894,
+      "type": "UNKTR",
+      "type_plain": "Unknown Trouble",
+      "severity": "low",
+      "division": "D42",
+      "location": "DEEPDALE DR - HOOKWOOD DR",
+      "ts": "2026-12-04T06:42:37+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_56dd336de5e9",
+      "source": "police",
+      "lat": 43.650667689771275,
+      "lng": -79.36666165400118,
+      "type": "SEEAM",
+      "type_plain": "See Ambulance (medical assist request)",
+      "severity": "low",
+      "division": "D51",
+      "location": "NICHOLSON LANE - FRONT ST E",
+      "ts": "2026-12-04T06:39:51+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_1330830180fe",
+      "source": "police",
+      "lat": 43.648956188059785,
+      "lng": -79.37881264467882,
+      "type": "ARR",
+      "type_plain": "Arrest / Arrived at Scene",
+      "severity": "low",
+      "division": "D52",
+      "location": "JORDAN ST - BAY ST",
+      "ts": "2026-12-04T06:38:41+00:00",
+      "related": [
+        {
+          "id": "tps_aacd0d412b2b",
+          "distance_m": 174,
+          "minutes_apart": 21
+        },
+        {
+          "id": "tps_065c92bc75c5",
+          "distance_m": 325,
+          "minutes_apart": 42
+        }
+      ],
+      "camera": {
+        "name": "Yonge St & King St",
+        "src": "city",
+        "distance_m": 85,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8200.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_71b593a7f958",
+      "source": "police",
+      "lat": 43.66244530499301,
+      "lng": -79.35134917183309,
+      "type": "PIACC",
+      "type_plain": "Personal Injury Accident",
+      "severity": "low",
+      "division": "D55",
+      "location": "BROADVIEW AVE - DUNDAS ST E",
+      "ts": "2026-12-04T06:38:17+00:00",
+      "related": [
+        {
+          "id": "tps_7707bed6ecdf",
+          "distance_m": 0,
+          "minutes_apart": 13
+        },
+        {
+          "id": "tps_53ae8b9aab17",
+          "distance_m": 581,
+          "minutes_apart": 10
+        }
+      ],
+      "camera": {
+        "name": "Broadview Ave & Dundas St E",
+        "src": "city",
+        "distance_m": 14,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8211.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_8fad66791a7b",
+      "source": "police",
+      "lat": 43.765382276386816,
+      "lng": -79.50267180956561,
+      "type": "PERGU",
+      "type_plain": "Person Guarding / Person Gone",
+      "severity": "low",
+      "division": "D32",
+      "location": "LN 1 W SENTINEL S DELABO - DAN IANNUZZI PARK TRL",
+      "ts": "2026-12-04T06:34:47+00:00",
+      "related": [
+        {
+          "id": "tps_58ec14064b83",
+          "distance_m": 0,
+          "minutes_apart": 85
+        },
+        {
+          "id": "tps_53ffd28a368a",
+          "distance_m": 0,
+          "minutes_apart": 103
+        }
+      ]
+    },
+    {
+      "id": "tps_6e1e31799cf8",
+      "source": "police",
+      "lat": 43.66724462153788,
+      "lng": -79.44416362138868,
+      "type": "HOLAL",
+      "type_plain": "HOLAL",
+      "severity": "low",
+      "division": "D11",
+      "location": "DUFFERIN ST - EMERSON AVE",
+      "ts": "2026-12-04T06:30:50+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_3b090722d55b",
+      "source": "police",
+      "lat": 43.6881677443059,
+      "lng": -79.3941268630522,
+      "type": "UNKTR",
+      "type_plain": "Unknown Trouble",
+      "severity": "low",
+      "division": "D53",
+      "location": "YONGE ST - ST CLAIR AVE E",
+      "ts": "2026-12-04T06:30:17+00:00",
+      "related": [
+        {
+          "id": "tps_1ecaeca25ecb",
+          "distance_m": 122,
+          "minutes_apart": 2
+        }
+      ],
+      "camera": {
+        "name": "Yonge St & St Clair Ave",
+        "src": "city",
+        "distance_m": 21,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8161.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_89e0cdde7960",
+      "source": "police",
+      "lat": 43.69650816704298,
+      "lng": -79.44244608948505,
+      "type": "DISPU",
+      "type_plain": "Dispute",
+      "severity": "low",
+      "division": "D13",
+      "location": "LANARK AVE - LANARK AVE",
+      "ts": "2026-12-04T06:29:42+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_1ecaeca25ecb",
+      "source": "police",
+      "lat": 43.68839934636224,
+      "lng": -79.39263986497019,
+      "type": "SEEAM",
+      "type_plain": "See Ambulance (medical assist request)",
+      "severity": "low",
+      "division": "D53",
+      "location": "TAMBLYN LANE - ALVIN AVE",
+      "ts": "2026-12-04T06:28:35+00:00",
+      "related": [
+        {
+          "id": "tps_3b090722d55b",
+          "distance_m": 122,
+          "minutes_apart": 2
+        }
+      ],
+      "camera": {
+        "name": "Yonge St & St Clair Ave",
+        "src": "city",
+        "distance_m": 112,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8161.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_30bbf3a21d65",
+      "source": "police",
+      "lat": 43.66415014051658,
+      "lng": -79.45945062212554,
+      "type": "UNKTR",
+      "type_plain": "Unknown Trouble",
+      "severity": "low",
+      "division": "D11",
+      "location": "HUMBERSIDE AVE - ANNETTE ST",
+      "ts": "2026-12-04T06:28:18+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_3e52919d0ac8",
+      "source": "police",
+      "lat": 43.61571190400967,
+      "lng": -79.52637912033536,
+      "type": "DISPU",
+      "type_plain": "Dispute",
+      "severity": "low",
+      "division": "D22",
+      "location": "KIPLING AVE - KIPLING S EVANS W RAMP",
+      "ts": "2026-12-04T06:26:14+00:00",
+      "related": [],
+      "camera": {
+        "name": "Kipling Ave & Evans Ave",
+        "src": "city",
+        "distance_m": 153,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8124.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_8921ef3826e6",
+      "source": "police",
+      "lat": 43.60397029746594,
+      "lng": -79.51933987395151,
+      "type": "PDACC",
+      "type_plain": "Property Damage Accident",
+      "severity": "low",
+      "division": "HP",
+      "location": "KIPLING AVE - NEW TORONTO ST",
+      "ts": "2026-12-04T06:20:28+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_bb3706451ad9",
+      "source": "police",
+      "lat": 43.70582865024201,
+      "lng": -79.50458424517285,
+      "type": "DISPU",
+      "type_plain": "Dispute",
+      "severity": "low",
+      "division": "D12",
+      "location": "MERRILL AVE - JANE ST",
+      "ts": "2026-12-04T06:19:42+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_c251bd3b4c82",
+      "source": "police",
+      "lat": 43.75586489427898,
+      "lng": -79.21724012533218,
+      "type": "IMPDR",
+      "type_plain": "Impaired Driver",
+      "severity": "low",
+      "division": "D43",
+      "location": "KOLLAR DR - PALACKY ST",
+      "ts": "2026-12-04T06:18:02+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_aacd0d412b2b",
+      "source": "police",
+      "lat": 43.64940708851071,
+      "lng": -79.3767471460558,
+      "type": "DAMJU",
+      "type_plain": "DAMJU",
+      "severity": "low",
+      "division": "D51",
+      "location": "YONGE ST - VICTORIA ST",
+      "ts": "2026-12-04T06:17:47+00:00",
+      "related": [
+        {
+          "id": "tps_1330830180fe",
+          "distance_m": 174,
+          "minutes_apart": 21
+        },
+        {
+          "id": "tps_065c92bc75c5",
+          "distance_m": 420,
+          "minutes_apart": 21
+        }
+      ],
+      "camera": {
+        "name": "Yonge St & King St",
+        "src": "city",
+        "distance_m": 86,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8199.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_2ba8da7079f9",
+      "source": "police",
+      "lat": 43.62296488969196,
+      "lng": -79.48120021595713,
+      "type": "SEEAM",
+      "type_plain": "See Ambulance (medical assist request)",
+      "severity": "low",
+      "division": "D22",
+      "location": "HUMBER BAY PARK EAST TRL - MIMICO CREEK",
+      "ts": "2026-12-04T06:17:02+00:00",
+      "related": [],
+      "camera": {
+        "name": "Lake Shore Blvd W & Marine Parade Dr",
+        "src": "city",
+        "distance_m": 11,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc9322.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_6e7e11e7d7c6",
+      "source": "police",
+      "lat": 43.65095649579513,
+      "lng": -79.42136582621005,
+      "type": "THEAU",
+      "type_plain": "THEAU",
+      "severity": "low",
+      "division": "D14",
+      "location": "BADEN ST - HARRISON ST",
+      "ts": "2026-12-04T06:15:33+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_69cd817dc332",
+      "source": "police",
+      "lat": 43.7184194706938,
+      "lng": -79.55667104185852,
+      "type": "UNKTR",
+      "type_plain": "Unknown Trouble",
+      "severity": "low",
+      "division": "D23",
+      "location": "LEDUC DR - ISLINGTON AVE",
+      "ts": "2026-12-04T06:14:54+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_519005a704d8",
+      "source": "police",
+      "lat": 43.649091588195176,
+      "lng": -79.35597976159933,
+      "type": "ARR",
+      "type_plain": "Arrest / Arrived at Scene",
+      "severity": "low",
+      "division": "D51",
+      "location": "CHERRY ST - LAKE SHORE BLVD E",
+      "ts": "2026-12-04T06:14:11+00:00",
+      "related": [],
+      "camera": {
+        "name": "F G Gardiner Xy W & Cherry St",
+        "src": "city",
+        "distance_m": 57,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc9325.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_edb7c83d54a9",
+      "source": "police",
+      "lat": 43.72039644590176,
+      "lng": -79.3389486210809,
+      "type": "SEEAM",
+      "type_plain": "See Ambulance (medical assist request)",
+      "severity": "low",
+      "division": "D55",
+      "location": "EGLINTON W IBM RAMP - DON MILLS RD",
+      "ts": "2026-12-04T06:13:32+00:00",
+      "related": [],
+      "camera": {
+        "name": "Eglinton Ave E & Don Mills Rd",
+        "src": "city",
+        "distance_m": 49,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8059.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_065c92bc75c5",
+      "source": "police",
+      "lat": 43.64604768515132,
+      "lng": -79.37914544445697,
+      "type": "DIS",
+      "type_plain": "Disturbance",
+      "severity": "medium",
+      "division": "D52",
+      "location": " - ",
+      "ts": "2026-12-04T05:56:27+00:00",
+      "related": [
+        {
+          "id": "tps_1330830180fe",
+          "distance_m": 325,
+          "minutes_apart": 42
+        },
+        {
+          "id": "tps_aacd0d412b2b",
+          "distance_m": 420,
+          "minutes_apart": 21
+        }
+      ],
+      "camera": {
+        "name": "University Ave & Front St W / York St",
+        "src": "city",
+        "distance_m": 293,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8004.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_d64246d7f922",
+      "source": "police",
+      "lat": 43.770798620723674,
+      "lng": -79.30190217150499,
+      "type": "PERGU",
+      "type_plain": "Person Guarding / Person Gone",
+      "severity": "low",
+      "division": "D41",
+      "location": "WARDEN AVE - ",
+      "ts": "2026-12-04T05:55:36+00:00",
+      "related": [],
+      "camera": {
+        "name": "Warden Ave & 401 C W Warden Av Ramp",
+        "src": "city",
+        "distance_m": 225,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8158.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_c00eedbee499",
+      "source": "police",
+      "lat": 43.78886658494799,
+      "lng": -79.24009727624617,
+      "type": "ARR",
+      "type_plain": "Arrest / Arrived at Scene",
+      "severity": "low",
+      "division": "D42",
+      "location": "SCUNTHORPE RD - MARKHAM RD",
+      "ts": "2026-12-04T05:46:35+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_150898a1c4db",
+      "source": "police",
+      "lat": 43.785339392839056,
+      "lng": -79.19332999616228,
+      "type": "SEEAM",
+      "type_plain": "See Ambulance (medical assist request)",
+      "severity": "low",
+      "division": "D43",
+      "location": " - ",
+      "ts": "2026-12-04T05:39:58+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_3be4d6a37fce",
+      "source": "police",
+      "lat": 43.67840624704042,
+      "lng": -79.35842278546417,
+      "type": "HAZ",
+      "type_plain": "Hazard",
+      "severity": "low",
+      "division": "D55",
+      "location": "BROADVIEW AVE - PRETORIA AVE",
+      "ts": "2026-12-04T05:39:47+00:00",
+      "related": [
+        {
+          "id": "tps_6fcf2f1b45fd",
+          "distance_m": 254,
+          "minutes_apart": 74
+        }
+      ],
+      "camera": {
+        "name": "Danforth Ave & Broadview Ave",
+        "src": "city",
+        "distance_m": 241,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8216.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_5374d487110c",
+      "source": "police",
+      "lat": 43.64964809551292,
+      "lng": -79.33921367555514,
+      "type": "PIACC",
+      "type_plain": "Personal Injury Accident",
+      "severity": "low",
+      "division": "D55",
+      "location": "REGATTA RD - TORONTO SHORELINE",
+      "ts": "2026-12-04T05:22:51+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_f0ab8d29c324",
+      "source": "police",
+      "lat": 43.6387094894521,
+      "lng": -79.44620901792912,
+      "type": "IMPDR",
+      "type_plain": "Impaired Driver",
+      "severity": "low",
+      "division": "D11",
+      "location": "KING ST W - THE QUEENSWAY",
+      "ts": "2026-12-04T05:19:27+00:00",
+      "related": [],
+      "camera": {
+        "name": "The Queensway & King St W / Roncesvalles Ave",
+        "src": "city",
+        "distance_m": 18,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8025.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_8cb1c7f0853e",
+      "source": "police",
+      "lat": 43.683932870884654,
+      "lng": -79.35694949798759,
+      "type": "IMPDR",
+      "type_plain": "Impaired Driver",
+      "severity": "low",
+      "division": "D55",
+      "location": "POTTERY RD - BROADVIEW AVE",
+      "ts": "2026-12-04T05:14:54+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_beef9a318871",
+      "source": "police",
+      "lat": 43.71873764501817,
+      "lng": -79.36556879543656,
+      "type": "DIS",
+      "type_plain": "Disturbance",
+      "severity": "medium",
+      "division": "D53",
+      "location": " - ",
+      "ts": "2026-12-04T05:11:08+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_58ec14064b83",
+      "source": "police",
+      "lat": 43.765382276386816,
+      "lng": -79.50267180956561,
+      "type": "PERGU",
+      "type_plain": "Person Guarding / Person Gone",
+      "severity": "low",
+      "division": "D31",
+      "location": "LN 1 W SENTINEL S DELABO - DAN IANNUZZI PARK TRL",
+      "ts": "2026-12-04T05:09:55+00:00",
+      "related": [
+        {
+          "id": "tps_53ffd28a368a",
+          "distance_m": 0,
+          "minutes_apart": 18
+        },
+        {
+          "id": "tps_8fad66791a7b",
+          "distance_m": 0,
+          "minutes_apart": 85
+        }
+      ]
+    },
+    {
+      "id": "tps_f39fa2114c24",
+      "source": "police",
+      "lat": 43.66346740884906,
+      "lng": -79.4188333287648,
+      "type": "NOIPA",
+      "type_plain": "NOIPA",
+      "severity": "low",
+      "division": "D14",
+      "location": "CHRISTIE PITS PARK TRL - CHRISTIE PITS PARK TRL",
+      "ts": "2026-12-04T05:07:39+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_3520d2bdefc2",
+      "source": "police",
+      "lat": 43.768185189116764,
+      "lng": -79.38840431272321,
+      "type": "DIS",
+      "type_plain": "Disturbance",
+      "severity": "medium",
+      "division": "D33",
+      "location": "TEAGARDEN CRT - SPRING GARDEN AVE",
+      "ts": "2026-12-04T05:04:47+00:00",
+      "related": [],
+      "camera": {
+        "name": "Sheppard Ave E & Bayview Ave",
+        "src": "city",
+        "distance_m": 192,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8102.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_eb93adb3ddbb",
+      "source": "police",
+      "lat": 43.73087856940539,
+      "lng": -79.59939966806567,
+      "type": "MISEL",
+      "type_plain": "MISEL",
+      "severity": "low",
+      "division": "D23",
+      "location": "WESTMORE DR - 27 HWY N",
+      "ts": "2026-12-04T04:59:39+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_e088f1bacc5b",
+      "source": "police",
+      "lat": 43.655417494521224,
+      "lng": -79.3851928438504,
+      "type": "ARR",
+      "type_plain": "Arrest / Arrived at Scene",
+      "severity": "low",
+      "division": "D52",
+      "location": "DUNDAS ST W - ELIZABETH ST",
+      "ts": "2026-12-04T04:57:13+00:00",
+      "related": [],
+      "camera": {
+        "name": "University Ave & Dundas St",
+        "src": "city",
+        "distance_m": 238,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8033.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_ab39f39756c1",
+      "source": "police",
+      "lat": 43.73149736076342,
+      "lng": -79.4325992966912,
+      "type": "DIS",
+      "type_plain": "Disturbance",
+      "severity": "medium",
+      "division": "D32",
+      "location": "BANNOCKBURN AVE - NEPTUNE DR",
+      "ts": "2026-12-04T04:55:20+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_53ffd28a368a",
+      "source": "police",
+      "lat": 43.765382276386816,
+      "lng": -79.50267180956561,
+      "type": "PERGU",
+      "type_plain": "Person Guarding / Person Gone",
+      "severity": "low",
+      "division": "D42",
+      "location": "LN 1 W SENTINEL S DELABO - DAN IANNUZZI PARK TRL",
+      "ts": "2026-12-04T04:51:27+00:00",
+      "related": [
+        {
+          "id": "tps_58ec14064b83",
+          "distance_m": 0,
+          "minutes_apart": 18
+        },
+        {
+          "id": "tps_8fad66791a7b",
+          "distance_m": 0,
+          "minutes_apart": 103
+        }
+      ]
+    },
+    {
+      "id": "tps_6b0d66a47619",
+      "source": "police",
+      "lat": 43.761515587776984,
+      "lng": -79.41092000144481,
+      "type": "DIS",
+      "type_plain": "Disturbance",
+      "severity": "medium",
+      "division": "D32",
+      "location": "YONGE ST - DORIS AVE",
+      "ts": "2026-12-04T04:46:50+00:00",
+      "related": [],
+      "camera": {
+        "name": "Sheppard Ave & Yonge St",
+        "src": "city",
+        "distance_m": 27,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8104.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_3c9b9e8a013b",
+      "source": "police",
+      "lat": 43.65503981084795,
+      "lng": -79.45340881552916,
+      "type": "DAMPR",
+      "type_plain": "Damage to Property (Priority)",
+      "severity": "low",
+      "division": "D11",
+      "location": "RONCESVALLES AVE - BLOOR ST W",
+      "ts": "2026-12-04T04:43:39+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_52fa8f6346a5",
+      "source": "police",
+      "lat": 43.64049657920943,
+      "lng": -79.38327024170712,
+      "type": "PIACC",
+      "type_plain": "Personal Injury Accident",
+      "severity": "low",
+      "division": "HP",
+      "location": "GARDINER XWY W - LAKE SHORE BLVD W",
+      "ts": "2026-12-04T04:43:22+00:00",
+      "related": [
+        {
+          "id": "tps_311f89c41725",
+          "distance_m": 307,
+          "minutes_apart": 34
+        }
+      ],
+      "camera": {
+        "name": "Lake Shore Blvd W & Lower Simcoe St",
+        "src": "city",
+        "distance_m": 16,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc9329.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_6fcf2f1b45fd",
+      "source": "police",
+      "lat": 43.67668254343189,
+      "lng": -79.35635668463875,
+      "type": "ASSJU",
+      "type_plain": "Assault (Just Occurred)",
+      "severity": "high",
+      "division": "D55",
+      "location": "BROADVIEW AVE - ELLERBECK ST",
+      "ts": "2026-12-04T04:26:15+00:00",
+      "related": [
+        {
+          "id": "tps_3be4d6a37fce",
+          "distance_m": 254,
+          "minutes_apart": 74
+        }
+      ],
+      "camera": {
+        "name": "Danforth Ave & Broadview Ave",
+        "src": "city",
+        "distance_m": 222,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8216.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_7b053d672fce",
+      "source": "police",
+      "lat": 43.71636922738574,
+      "lng": -79.37671707768793,
+      "type": "ROB",
+      "type_plain": "ROB",
+      "severity": "low",
+      "division": "D53",
+      "location": "BESSBOROUGH DR - ROXVILLE AVE",
+      "ts": "2026-12-04T04:20:01+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_367cb180a539",
+      "source": "police",
+      "lat": 43.74414518291392,
+      "lng": -79.40671388896679,
+      "type": "DIS",
+      "type_plain": "Disturbance",
+      "severity": "medium",
+      "division": "D32",
+      "location": "WILSON AVE - WILLIAM CARSON CRES",
+      "ts": "2026-12-04T04:12:37+00:00",
+      "related": [],
+      "camera": {
+        "name": "Yonge St & York Mills Rd / Wilson Ave",
+        "src": "city",
+        "distance_m": 28,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8154.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_414f0a9d670a",
+      "source": "police",
+      "lat": 43.74363175999314,
+      "lng": -79.60390506513085,
+      "type": "BREEN",
+      "type_plain": "BREEN",
+      "severity": "low",
+      "division": "D23",
+      "location": "HEPC - WESTMORE DR",
+      "ts": "2026-12-04T04:12:24+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_311f89c41725",
+      "source": "police",
+      "lat": 43.63954587824116,
+      "lng": -79.38685773931546,
+      "type": "DIS",
+      "type_plain": "Disturbance",
+      "severity": "medium",
+      "division": "D52",
+      "location": "ROBERTSON CRES - REES ST",
+      "ts": "2026-12-04T04:09:47+00:00",
+      "related": [
+        {
+          "id": "tps_52fa8f6346a5",
+          "distance_m": 307,
+          "minutes_apart": 34
+        }
+      ],
+      "camera": {
+        "name": "Lake Shore Blvd W & Rees St",
+        "src": "city",
+        "distance_m": 5,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc9204.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_a65b0f6f811e",
+      "source": "police",
+      "lat": 43.723657055150866,
+      "lng": -79.45130621630454,
+      "type": "TRE",
+      "type_plain": "Trespassing",
+      "severity": "low",
+      "division": "D32",
+      "location": "JANE OSLER BLVD - 401 C E YORKDALE RD RAMP",
+      "ts": "2026-12-04T03:57:37+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_b8b47467caa4",
+      "source": "police",
+      "lat": 43.65192559239198,
+      "lng": -79.40281393303503,
+      "type": "ASSJU",
+      "type_plain": "Assault (Just Occurred)",
+      "severity": "high",
+      "division": "D14",
+      "location": "HICKORY ST - CASIMIR ST",
+      "ts": "2026-12-04T03:56:10+00:00",
+      "related": [],
+      "camera": {
+        "name": "Dundas St W & Bathurst St",
+        "src": "city",
+        "distance_m": 261,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8253.jpg"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tps_ba84e643b3cd",
+      "source": "police",
+      "lat": 43.66565180475552,
+      "lng": -79.38769484642785,
+      "type": "BREPR",
+      "type_plain": "Break and Enter (Priority)",
+      "severity": "high",
+      "division": "D52",
+      "location": "ST NICHOLAS ST - BAY ST",
+      "ts": "2026-12-04T03:45:42+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_490f715ac704",
+      "source": "police",
+      "lat": 43.65647529557901,
+      "lng": -79.3605006600444,
+      "type": "UNKTR",
+      "type_plain": "Unknown Trouble",
+      "severity": "low",
+      "division": "D51",
+      "location": "SACKVILLE ST - ST PAUL ST",
+      "ts": "2026-12-04T03:43:32+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_6f1cb8234f24",
+      "source": "police",
+      "lat": 43.75771699120947,
+      "lng": -79.23525552303381,
+      "type": "SEEAM",
+      "type_plain": "See Ambulance (medical assist request)",
+      "severity": "low",
+      "division": "D43",
+      "location": "BELLAMY RD N - LAWRENCE AVE E",
+      "ts": "2026-12-04T03:39:47+00:00",
+      "related": []
+    },
+    {
+      "id": "tps_7880c1cfd1df",
+      "source": "police",
+      "lat": 43.66701919224092,
+      "lng": -79.31353872503584,
+      "type": "DIS",
+      "type_plain": "Disturbance",
+      "severity": "medium",
+      "division": "D55",
+      "location": "EASTERN AVE - ORCHARD PARK BLVD",
+      "ts": "2026-12-04T03:35:08+00:00",
+      "related": [],
+      "camera": {
+        "name": "Queen St & Kingston Rd / Eastern Ave",
+        "src": "city",
+        "distance_m": 57,
+        "views": [
+          [
+            "Live",
+            "https://opendata.toronto.ca/transportation/tmc/rescucameraimages/CameraImages/loc8203.jpg"
+          ]
+        ]
+      }
+    },
     {
       "id": "tps_e8f2020ce74e",
       "source": "police",
@@ -751,15 +1965,434 @@
   "anomalies": [],
   "area_summary": {
     "areas": 95,
-    "assigned": 37,
+    "assigned": 97,
     "by_fsa": {
-      "M5P": {
-        "n": 1,
+      "M6K": {
+        "n": 6,
+        "sev": {
+          "critical": 0,
+          "high": 3,
+          "medium": 0,
+          "low": 3
+        },
+        "src": {
+          "police": 6
+        },
+        "hours": [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2
+        ],
+        "worst": [
+          -1,
+          2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          0
+        ],
+        "pct_busier": 98,
+        "latest": [
+          "tps_50da5b25ce26",
+          "tps_3f1774451afe",
+          "tps_f0ab8d29c324"
+        ]
+      },
+      "M9W": {
+        "n": 3,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 3
+        },
+        "src": {
+          "police": 3
+        },
+        "hours": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "worst": [
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "pct_busier": 87,
+        "latest": [
+          "tps_80984e9d29e8",
+          "tps_69cd817dc332",
+          "tps_fdf37510ab68"
+        ]
+      },
+      "M1H": {
+        "n": 4,
+        "sev": {
+          "critical": 0,
+          "high": 2,
+          "medium": 0,
+          "low": 2
+        },
+        "src": {
+          "police": 4
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          2
+        ],
+        "pct_busier": 94,
+        "latest": [
+          "tps_0a9cb3b90725",
+          "tps_c00eedbee499",
+          "tps_c52582f0ac43"
+        ]
+      },
+      "M3J": {
+        "n": 4,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 4
+        },
+        "src": {
+          "police": 4
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          1,
+          1
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          0
+        ],
+        "pct_busier": 94,
+        "latest": [
+          "tps_7aa4a5300c92",
+          "tps_8fad66791a7b",
+          "tps_58ec14064b83"
+        ]
+      },
+      "M4P": {
+        "n": 2,
         "sev": {
           "critical": 0,
           "high": 0,
           "medium": 1,
-          "low": 0
+          "low": 1
+        },
+        "src": {
+          "police": 2
+        },
+        "hours": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "worst": [
+          -1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "pct_busier": 74,
+        "latest": [
+          "tps_55eb4afc0844",
+          "tps_0383c757f8ae"
+        ]
+      },
+      "M5T": {
+        "n": 4,
+        "sev": {
+          "critical": 0,
+          "high": 1,
+          "medium": 0,
+          "low": 3
+        },
+        "src": {
+          "police": 4
+        },
+        "hours": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ],
+        "worst": [
+          0,
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          -1,
+          -1,
+          0
+        ],
+        "pct_busier": 94,
+        "latest": [
+          "tps_1c154159fa59",
+          "tps_b8b47467caa4",
+          "tps_8a60f6cc2f3a"
+        ]
+      },
+      "M8W": {
+        "n": 1,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 1
         },
         "src": {
           "police": 1
@@ -814,20 +2447,1333 @@
           -1,
           -1,
           -1,
-          1
+          0
         ],
-        "pct_busier": 71,
+        "pct_busier": 47,
         "latest": [
-          "tps_e8f2020ce74e"
+          "tps_efa17330a493"
         ]
       },
-      "M5T": {
+      "M4M": {
         "n": 2,
         "sev": {
           "critical": 0,
           "high": 0,
           "medium": 0,
           "low": 2
+        },
+        "src": {
+          "police": 2
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "pct_busier": 74,
+        "latest": [
+          "tps_7707bed6ecdf",
+          "tps_71b593a7f958"
+        ]
+      },
+      "M9N": {
+        "n": 3,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 2
+        },
+        "src": {
+          "police": 3
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "pct_busier": 87,
+        "latest": [
+          "tps_74456911f752",
+          "tps_bb3706451ad9",
+          "tps_344a8d44e767"
+        ]
+      },
+      "M5A": {
+        "n": 6,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 5
+        },
+        "src": {
+          "police": 6
+        },
+        "hours": [
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        "worst": [
+          -1,
+          1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          0,
+          0
+        ],
+        "pct_busier": 98,
+        "latest": [
+          "tps_53ae8b9aab17",
+          "tps_519005a704d8",
+          "tps_490f715ac704"
+        ]
+      },
+      "M1S": {
+        "n": 2,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 2
+        },
+        "src": {
+          "police": 2
+        },
+        "hours": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "worst": [
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "pct_busier": 74,
+        "latest": [
+          "tps_e9ac31a0283e",
+          "tps_ecb063375112"
+        ]
+      },
+      "M5E": {
+        "n": 1,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 1
+        },
+        "src": {
+          "police": 1
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "pct_busier": 47,
+        "latest": [
+          "tps_56dd336de5e9"
+        ]
+      },
+      "M5C": {
+        "n": 3,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 2
+        },
+        "src": {
+          "police": 3
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "pct_busier": 87,
+        "latest": [
+          "tps_1330830180fe",
+          "tps_aacd0d412b2b",
+          "tps_065c92bc75c5"
+        ]
+      },
+      "M6H": {
+        "n": 2,
+        "sev": {
+          "critical": 0,
+          "high": 1,
+          "medium": 0,
+          "low": 1
+        },
+        "src": {
+          "police": 2
+        },
+        "hours": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "worst": [
+          -1,
+          2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "pct_busier": 74,
+        "latest": [
+          "tps_6e1e31799cf8",
+          "tps_2ab82dbe3691"
+        ]
+      },
+      "M4T": {
+        "n": 2,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 2
+        },
+        "src": {
+          "police": 2
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "pct_busier": 74,
+        "latest": [
+          "tps_3b090722d55b",
+          "tps_1ecaeca25ecb"
+        ]
+      },
+      "M6C": {
+        "n": 2,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 1
+        },
+        "src": {
+          "police": 2
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "pct_busier": 74,
+        "latest": [
+          "tps_89e0cdde7960",
+          "tps_80f657cc60a8"
+        ]
+      },
+      "M6P": {
+        "n": 2,
+        "sev": {
+          "critical": 0,
+          "high": 1,
+          "medium": 0,
+          "low": 1
+        },
+        "src": {
+          "police": 2
+        },
+        "hours": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          2,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "pct_busier": 74,
+        "latest": [
+          "tps_30bbf3a21d65",
+          "tps_6f28ac9bdad1"
+        ]
+      },
+      "M8Z": {
+        "n": 1,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 1
+        },
+        "src": {
+          "police": 1
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "pct_busier": 47,
+        "latest": [
+          "tps_3e52919d0ac8"
+        ]
+      },
+      "M8V": {
+        "n": 1,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 1
+        },
+        "src": {
+          "police": 1
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "pct_busier": 47,
+        "latest": [
+          "tps_8921ef3826e6"
+        ]
+      },
+      "M1G": {
+        "n": 4,
+        "sev": {
+          "critical": 0,
+          "high": 1,
+          "medium": 2,
+          "low": 1
+        },
+        "src": {
+          "police": 4
+        },
+        "hours": [
+          2,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "worst": [
+          2,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "pct_busier": 94,
+        "latest": [
+          "tps_c251bd3b4c82",
+          "tps_83f2a3246eed",
+          "tps_4ee9950616c3"
+        ]
+      },
+      "M8Y": {
+        "n": 1,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 1
+        },
+        "src": {
+          "police": 1
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "pct_busier": 47,
+        "latest": [
+          "tps_2ba8da7079f9"
+        ]
+      },
+      "M6J": {
+        "n": 2,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 1
+        },
+        "src": {
+          "police": 2
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "pct_busier": 74,
+        "latest": [
+          "tps_6e7e11e7d7c6",
+          "tps_0d102efac598"
+        ]
+      },
+      "M3C": {
+        "n": 3,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 3
+        },
+        "src": {
+          "police": 3
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "pct_busier": 87,
+        "latest": [
+          "tps_edb7c83d54a9",
+          "tps_44d3b8689d24",
+          "tps_69735e5fb027"
+        ]
+      },
+      "M1T": {
+        "n": 1,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 1
+        },
+        "src": {
+          "police": 1
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1
+        ],
+        "pct_busier": 47,
+        "latest": [
+          "tps_d64246d7f922"
+        ]
+      },
+      "M1E": {
+        "n": 2,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 1
+        },
+        "src": {
+          "police": 1,
+          "fire": 1
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          -1
+        ],
+        "pct_busier": 74,
+        "latest": [
+          "tps_150898a1c4db",
+          "tfs_F26193120"
+        ]
+      },
+      "M4K": {
+        "n": 3,
+        "sev": {
+          "critical": 0,
+          "high": 1,
+          "medium": 0,
+          "low": 2
+        },
+        "src": {
+          "police": 3
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          0,
+          -1,
+          -1
+        ],
+        "pct_busier": 87,
+        "latest": [
+          "tps_3be4d6a37fce",
+          "tps_8cb1c7f0853e",
+          "tps_6fcf2f1b45fd"
+        ]
+      },
+      "M4G": {
+        "n": 2,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 1
         },
         "src": {
           "police": 2
@@ -854,9 +3800,9 @@
           0,
           0,
           1,
+          1,
           0,
-          0,
-          1
+          0
         ],
         "worst": [
           -1,
@@ -880,26 +3826,26 @@
           -1,
           -1,
           0,
+          1,
           -1,
-          -1,
-          0
+          -1
         ],
-        "pct_busier": 94,
+        "pct_busier": 74,
         "latest": [
-          "tps_8a60f6cc2f3a",
-          "tps_1973030baa76"
+          "tps_beef9a318871",
+          "tps_7b053d672fce"
         ]
       },
-      "M1E": {
+      "M6G": {
         "n": 1,
         "sev": {
           "critical": 0,
           "high": 0,
-          "medium": 1,
-          "low": 0
+          "medium": 0,
+          "low": 1
         },
         "src": {
-          "fire": 1
+          "police": 1
         },
         "hours": [
           0,
@@ -923,9 +3869,9 @@
           0,
           0,
           0,
+          1,
           0,
-          0,
-          1
+          0
         ],
         "worst": [
           -1,
@@ -949,16 +3895,16 @@
           -1,
           -1,
           -1,
+          0,
           -1,
-          -1,
-          1
+          -1
         ],
-        "pct_busier": 71,
+        "pct_busier": 47,
         "latest": [
-          "tfs_F26193120"
+          "tps_f39fa2114c24"
         ]
       },
-      "M6J": {
+      "M2K": {
         "n": 1,
         "sev": {
           "critical": 0,
@@ -991,9 +3937,9 @@
           0,
           0,
           0,
+          1,
           0,
-          0,
-          1
+          0
         ],
         "worst": [
           -1,
@@ -1017,25 +3963,164 @@
           -1,
           -1,
           -1,
+          1,
           -1,
-          -1,
-          1
+          -1
         ],
-        "pct_busier": 71,
+        "pct_busier": 47,
         "latest": [
-          "tps_0d102efac598"
+          "tps_3520d2bdefc2"
         ]
       },
-      "M3C": {
-        "n": 2,
+      "M9V": {
+        "n": 3,
         "sev": {
           "critical": 0,
           "high": 0,
           "medium": 0,
-          "low": 2
+          "low": 3
+        },
+        "src": {
+          "police": 3
+        },
+        "hours": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          0,
+          -1,
+          -1
+        ],
+        "pct_busier": 87,
+        "latest": [
+          "tps_eb93adb3ddbb",
+          "tps_414f0a9d670a",
+          "tps_fe200bb2a0ca"
+        ]
+      },
+      "M5G": {
+        "n": 2,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 1
         },
         "src": {
           "police": 2
+        },
+        "hours": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "worst": [
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          -1
+        ],
+        "pct_busier": 74,
+        "latest": [
+          "tps_e088f1bacc5b",
+          "tps_71761f3afb8b"
+        ]
+      },
+      "M5M": {
+        "n": 1,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "src": {
+          "police": 1
         },
         "hours": [
           0,
@@ -1059,9 +4144,9 @@
           0,
           0,
           0,
+          1,
           0,
-          0,
-          2
+          0
         ],
         "worst": [
           -1,
@@ -1085,17 +4170,425 @@
           -1,
           -1,
           -1,
+          1,
           -1,
-          -1,
-          0
+          -1
         ],
-        "pct_busier": 94,
+        "pct_busier": 47,
         "latest": [
-          "tps_44d3b8689d24",
-          "tps_69735e5fb027"
+          "tps_ab39f39756c1"
         ]
       },
-      "M1H": {
+      "M2N": {
+        "n": 2,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 2,
+          "low": 0
+        },
+        "src": {
+          "police": 2
+        },
+        "hours": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "pct_busier": 74,
+        "latest": [
+          "tps_6b0d66a47619",
+          "tps_bb7288885390"
+        ]
+      },
+      "M6R": {
+        "n": 1,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 1
+        },
+        "src": {
+          "police": 1
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          -1
+        ],
+        "pct_busier": 47,
+        "latest": [
+          "tps_3c9b9e8a013b"
+        ]
+      },
+      "M5J": {
+        "n": 1,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 1
+        },
+        "src": {
+          "police": 1
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          -1
+        ],
+        "pct_busier": 47,
+        "latest": [
+          "tps_52fa8f6346a5"
+        ]
+      },
+      "M2P": {
+        "n": 1,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "src": {
+          "police": 1
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "pct_busier": 47,
+        "latest": [
+          "tps_367cb180a539"
+        ]
+      },
+      "M5V": {
+        "n": 1,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "src": {
+          "police": 1
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "pct_busier": 47,
+        "latest": [
+          "tps_311f89c41725"
+        ]
+      },
+      "M6A": {
+        "n": 1,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 1
+        },
+        "src": {
+          "police": 1
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          0,
+          -1,
+          -1,
+          -1
+        ],
+        "pct_busier": 47,
+        "latest": [
+          "tps_a65b0f6f811e"
+        ]
+      },
+      "M4Y": {
         "n": 2,
         "sev": {
           "critical": 0,
@@ -1107,6 +4600,75 @@
           "police": 2
         },
         "hours": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worst": [
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          2,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "pct_busier": 74,
+        "latest": [
+          "tps_ba84e643b3cd",
+          "tps_da68a26ac17e"
+        ]
+      },
+      "M1J": {
+        "n": 1,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 1
+        },
+        "src": {
+          "police": 1
+        },
+        "hours": [
           0,
           0,
           0,
@@ -1126,11 +4688,11 @@
           0,
           0,
           0,
+          1,
           0,
           0,
           0,
-          0,
-          2
+          0
         ],
         "worst": [
           -1,
@@ -1152,19 +4714,18 @@
           -1,
           -1,
           -1,
+          0,
           -1,
           -1,
           -1,
-          -1,
-          2
+          -1
         ],
-        "pct_busier": 94,
+        "pct_busier": 47,
         "latest": [
-          "tps_c52582f0ac43",
-          "tps_40c460658ace"
+          "tps_6f1cb8234f24"
         ]
       },
-      "M6C": {
+      "M4L": {
         "n": 1,
         "sev": {
           "critical": 0,
@@ -1195,11 +4756,11 @@
           0,
           0,
           0,
+          1,
           0,
           0,
           0,
-          0,
-          1
+          0
         ],
         "worst": [
           -1,
@@ -1221,15 +4782,83 @@
           -1,
           -1,
           -1,
+          1,
           -1,
           -1,
           -1,
-          -1,
-          1
+          -1
         ],
-        "pct_busier": 71,
+        "pct_busier": 47,
         "latest": [
-          "tps_80f657cc60a8"
+          "tps_7880c1cfd1df"
+        ]
+      },
+      "M5P": {
+        "n": 1,
+        "sev": {
+          "critical": 0,
+          "high": 0,
+          "medium": 1,
+          "low": 0
+        },
+        "src": {
+          "police": 1
+        },
+        "hours": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "worst": [
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "pct_busier": 47,
+        "latest": [
+          "tps_e8f2020ce74e"
         ]
       },
       "M1R": {
@@ -1247,6 +4876,7 @@
           0,
           0,
           0,
+          1,
           0,
           0,
           0,
@@ -1266,81 +4896,13 @@
           0,
           0,
           0,
-          0,
-          1
-        ],
-        "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
           0
         ],
-        "pct_busier": 71,
-        "latest": [
-          "tps_24d44032e825"
-        ]
-      },
-      "M9N": {
-        "n": 1,
-        "sev": {
-          "critical": 0,
-          "high": 0,
-          "medium": 1,
-          "low": 0
-        },
-        "src": {
-          "police": 1
-        },
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ],
         "worst": [
           -1,
           -1,
           -1,
+          0,
           -1,
           -1,
           -1,
@@ -1360,12 +4922,11 @@
           -1,
           -1,
           -1,
-          -1,
-          1
+          -1
         ],
-        "pct_busier": 71,
+        "pct_busier": 47,
         "latest": [
-          "tps_344a8d44e767"
+          "tps_24d44032e825"
         ]
       },
       "M6N": {
@@ -1383,6 +4944,7 @@
           0,
           0,
           0,
+          1,
           0,
           0,
           0,
@@ -1402,13 +4964,13 @@
           0,
           0,
           0,
-          0,
-          1
+          0
         ],
         "worst": [
           -1,
           -1,
           -1,
+          0,
           -1,
           -1,
           -1,
@@ -1428,10 +4990,9 @@
           -1,
           -1,
           -1,
-          -1,
-          0
+          -1
         ],
-        "pct_busier": 71,
+        "pct_busier": 47,
         "latest": [
           "tps_50498f0d2254"
         ]
@@ -1451,195 +5012,57 @@
           0,
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
           1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
           0
         ],
         "worst": [
           -1,
           -1,
           -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
           0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
           -1
         ],
-        "pct_busier": 71,
+        "pct_busier": 47,
         "latest": [
           "tps_a9592cde70e0"
-        ]
-      },
-      "M5A": {
-        "n": 3,
-        "sev": {
-          "critical": 0,
-          "high": 0,
-          "medium": 1,
-          "low": 2
-        },
-        "src": {
-          "police": 3
-        },
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          2,
-          1,
-          0
-        ],
-        "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          1,
-          0,
-          -1
-        ],
-        "pct_busier": 97,
-        "latest": [
-          "tps_11b09c6be95a",
-          "tps_ccbc8bd8bbdb",
-          "tps_ac333f91fc89"
-        ]
-      },
-      "M6P": {
-        "n": 1,
-        "sev": {
-          "critical": 0,
-          "high": 1,
-          "medium": 0,
-          "low": 0
-        },
-        "src": {
-          "police": 1
-        },
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0
-        ],
-        "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          2,
-          -1
-        ],
-        "pct_busier": 71,
-        "latest": [
-          "tps_6f28ac9bdad1"
         ]
       },
       "M6S": {
@@ -1656,674 +5079,58 @@
         "hours": [
           0,
           0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
           1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
           0,
           0
         ],
         "worst": [
           -1,
           -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
           0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
           -1,
           -1
         ],
-        "pct_busier": 71,
+        "pct_busier": 47,
         "latest": [
           "tps_fed41addf0de"
-        ]
-      },
-      "M9V": {
-        "n": 1,
-        "sev": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 1
-        },
-        "src": {
-          "police": 1
-        },
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0
-        ],
-        "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          0,
-          -1,
-          -1
-        ],
-        "pct_busier": 71,
-        "latest": [
-          "tps_fe200bb2a0ca"
-        ]
-      },
-      "M2N": {
-        "n": 1,
-        "sev": {
-          "critical": 0,
-          "high": 0,
-          "medium": 1,
-          "low": 0
-        },
-        "src": {
-          "police": 1
-        },
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0
-        ],
-        "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          1,
-          -1,
-          -1
-        ],
-        "pct_busier": 71,
-        "latest": [
-          "tps_bb7288885390"
-        ]
-      },
-      "M1G": {
-        "n": 3,
-        "sev": {
-          "critical": 0,
-          "high": 1,
-          "medium": 2,
-          "low": 0
-        },
-        "src": {
-          "police": 3
-        },
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          2,
-          1,
-          0,
-          0
-        ],
-        "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          2,
-          1,
-          -1,
-          -1
-        ],
-        "pct_busier": 97,
-        "latest": [
-          "tps_83f2a3246eed",
-          "tps_4ee9950616c3",
-          "tps_69766a4dcb35"
-        ]
-      },
-      "M6K": {
-        "n": 3,
-        "sev": {
-          "critical": 0,
-          "high": 3,
-          "medium": 0,
-          "low": 0
-        },
-        "src": {
-          "police": 3
-        },
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          2,
-          0,
-          0
-        ],
-        "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          2,
-          2,
-          -1,
-          -1
-        ],
-        "pct_busier": 97,
-        "latest": [
-          "tps_9d2863b290a0",
-          "tps_be9ebd098a4b",
-          "tps_2178c4e36573"
-        ]
-      },
-      "M6H": {
-        "n": 1,
-        "sev": {
-          "critical": 0,
-          "high": 1,
-          "medium": 0,
-          "low": 0
-        },
-        "src": {
-          "police": 1
-        },
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0
-        ],
-        "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          2,
-          -1,
-          -1
-        ],
-        "pct_busier": 71,
-        "latest": [
-          "tps_2ab82dbe3691"
-        ]
-      },
-      "M5G": {
-        "n": 1,
-        "sev": {
-          "critical": 0,
-          "high": 0,
-          "medium": 1,
-          "low": 0
-        },
-        "src": {
-          "police": 1
-        },
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0
-        ],
-        "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          1,
-          -1,
-          -1
-        ],
-        "pct_busier": 71,
-        "latest": [
-          "tps_71761f3afb8b"
-        ]
-      },
-      "M4P": {
-        "n": 1,
-        "sev": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 1
-        },
-        "src": {
-          "police": 1
-        },
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0
-        ],
-        "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          0,
-          -1,
-          -1
-        ],
-        "pct_busier": 71,
-        "latest": [
-          "tps_0383c757f8ae"
-        ]
-      },
-      "M9W": {
-        "n": 1,
-        "sev": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 1
-        },
-        "src": {
-          "police": 1
-        },
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0
-        ],
-        "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          0,
-          -1,
-          -1,
-          -1
-        ],
-        "pct_busier": 71,
-        "latest": [
-          "tps_fdf37510ab68"
-        ]
-      },
-      "M1S": {
-        "n": 1,
-        "sev": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 1
-        },
-        "src": {
-          "police": 1
-        },
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0
-        ],
-        "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          0,
-          -1,
-          -1,
-          -1
-        ],
-        "pct_busier": 71,
-        "latest": [
-          "tps_ecb063375112"
         ]
       },
       "M4J": {
@@ -2338,58 +5145,58 @@
           "police": 1
         },
         "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
           1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
           0,
           0,
           0
         ],
         "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
           0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
           -1,
           -1,
           -1
         ],
-        "pct_busier": 71,
+        "pct_busier": 47,
         "latest": [
           "tps_43f97a605907"
         ]
@@ -2406,58 +5213,58 @@
           "police": 1
         },
         "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
           1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
           0,
           0,
           0
         ],
         "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
           0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
           -1,
           -1,
           -1
         ],
-        "pct_busier": 71,
+        "pct_busier": 47,
         "latest": [
           "tps_2c5b69a7dd97"
         ]
@@ -2474,128 +5281,60 @@
           "police": 1
         },
         "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
           1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
           0,
           0,
           0
         ],
         "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
           1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
           -1,
           -1,
           -1
         ],
-        "pct_busier": 71,
+        "pct_busier": 47,
         "latest": [
           "tps_ca550a9abb00"
-        ]
-      },
-      "M4Y": {
-        "n": 1,
-        "sev": {
-          "critical": 0,
-          "high": 0,
-          "medium": 0,
-          "low": 1
-        },
-        "src": {
-          "police": 1
-        },
-        "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0
-        ],
-        "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          0,
-          -1,
-          -1,
-          -1,
-          -1
-        ],
-        "pct_busier": 71,
-        "latest": [
-          "tps_da68a26ac17e"
         ]
       },
       "M3L": {
@@ -2610,58 +5349,58 @@
           "police": 1
         },
         "hours": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
           1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
           0,
           0,
           0,
           0
         ],
         "worst": [
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
-          -1,
           0,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
           -1,
           -1,
           -1,
           -1
         ],
-        "pct_busier": 71,
+        "pct_busier": 47,
         "latest": [
           "tps_73e06ff4ac37"
         ]
