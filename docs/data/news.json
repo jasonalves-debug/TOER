@@ -1,14 +1,38 @@
 {
-  "generated": "2026-12-07T01:59:43.433651+00:00",
+  "generated": "2026-12-07T11:21:48.888383+00:00",
   "source_status": {
     "citynews": "live",
     "cbc": "live"
   },
   "articles": [
     {
+      "id": "news_citynews_https://toronto.citynews.ca/?p=4975904",
+      "source": "citynews",
+      "title": "Toronto, GTA under special weather statements due to strong wind gusts expected Monday",
+      "summary": "Environment and Climate Change Canada (ECCC) has issued special weather statements for Toronto and several surrounding GTA communities as powerful westerly winds sweep across southern Ontario Monday, with gusts reaching up to 80 km/h. The weather agency&#8217;s statements cover Toronto, Vaughan, Richmond Hill, Markham, Halton Region, Peel Region, Pickering, Oshawa and southern Durham Region. Forec",
+      "link": "https://toronto.citynews.ca/2026/12/07/toronto-weather-special-weather-statement-gta-winds/",
+      "ts": "2026-12-07T10:23:11+00:00",
+      "lat": 43.8361,
+      "lng": -79.4985,
+      "location": "Vaughan",
+      "approximate": true
+    },
+    {
+      "id": "news_citynews_https://toronto.citynews.ca/?p=4975881",
+      "source": "citynews",
+      "title": "Trade push, major projects in focus as Carney meets with premiers, Inuit leaders",
+      "summary": "MISSISSAUGA \u2014 Strengthening interprovincial trade and Ottawa's major projects legislation are top of mind as Prime Minister Mark Carney prepares to meet today with Canada's premiers and Inuit leaders.",
+      "link": "https://toronto.citynews.ca/2026/12/07/trade-push-major-projects-in-focus-as-carney-meets-with-premiers-inuit-leaders/",
+      "ts": "2026-12-07T09:01:02+00:00",
+      "lat": 43.589,
+      "lng": -79.6441,
+      "location": "Mississauga",
+      "approximate": true
+    },
+    {
       "id": "news_citynews_https://toronto.citynews.ca/?p=4975779",
       "source": "citynews",
-      "title": "Police say \u2018elderly\u2019 man critically injured after being struck in Richmond Hill",
+      "title": "Senior seriously injured after being struck in Richmond Hill",
       "summary": "A man has suffered critical injuries after being struck by a vehicle in Richmond Hill.",
       "link": "https://toronto.citynews.ca/2026/12/06/police-say-elderly-man-critically-injured-after-being-struck-in-richmond-hill/",
       "ts": "2026-12-07T00:39:19+00:00",
@@ -52,18 +76,6 @@
       "lng": -79.5139107,
       "location": "Toronto & Region Conservation",
       "approximate": false
-    },
-    {
-      "id": "news_citynews_https://toronto.citynews.ca/?p=4975617",
-      "source": "citynews",
-      "title": "Cyclist seriously injured after getting hit by a car downtown: Toronto police",
-      "summary": "Toronto police are investigating after a cyclist was hit by a car downtown on Sunday morning. Emergency crews were called to the area of Dundas Street West and Chestnut Street in the Yonge-Bay Corridor just after 6:15 a.m. for reports of a collision. The cyclist was transported to a hospital with serious, but non-life-threatening injuries. [&#8230;]",
-      "link": "https://toronto.citynews.ca/2026/12/06/cyclist-seriously-injured-after-getting-hit-by-a-car-downtown-toronto-police/",
-      "ts": "2026-12-06T15:27:20+00:00",
-      "lat": 43.6565147,
-      "lng": -79.3810752,
-      "location": "Dundas Street",
-      "approximate": true
     },
     {
       "id": "news_cbc_9.7449544",
@@ -135,18 +147,6 @@
       "lat": 43.589,
       "lng": -79.6441,
       "location": "Mississauga",
-      "approximate": true
-    },
-    {
-      "id": "news_cbc_9.7448581",
-      "source": "cbc",
-      "title": "Pickering woman charged after fatal Richmond Hill hit-and-run",
-      "summary": "A Pickering woman has been charged after failing to remain at the scene of a collision involving two vehicles that killed a 27-year-old man in Richmond Hill in October, police say.",
-      "link": "https://www.cbc.ca/news/canada/toronto/woman-charged-fatal-richmond-hill-hit-and-run-9.7448581?cmp=rss",
-      "ts": "2026-12-04T19:30:48+00:00",
-      "lat": 43.8828,
-      "lng": -79.4403,
-      "location": "Richmond Hill",
       "approximate": true
     }
   ]
