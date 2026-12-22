@@ -1,15 +1,27 @@
 {
-  "generated": "2026-12-22T01:53:40.023328+00:00",
+  "generated": "2026-12-22T08:37:01.532553+00:00",
   "source_status": {
     "citynews": "live",
     "cbc": "live"
   },
   "articles": [
     {
+      "id": "news_cbc_9.7471246",
+      "source": "cbc",
+      "title": "Man dead after being struck by vehicle in Newmarket hit and run, police say",
+      "summary": "A man is dead after he was struck by a vehicle in Newmarket on Monday, in what police say was a hit and run.",
+      "link": "https://www.cbc.ca/news/canada/toronto/pedestrian-fatal-newmarket-police-hit-and-run-9.7471246?cmp=rss",
+      "ts": "2026-12-22T02:14:30+00:00",
+      "lat": 44.0592,
+      "lng": -79.4613,
+      "location": "Newmarket",
+      "approximate": true
+    },
+    {
       "id": "news_citynews_https://toronto.citynews.ca/?p=4985371",
       "source": "citynews",
       "title": "Man dies after hit-and-run in Newmarket: York police",
-      "summary": "A man has died of injuries after being struck by a vehicle in Newmarket on Monday evening, York police say. Officers were called to Aspenwood Drive and Yonge Street just before 6 p.m. for reports of a pedestrian struck. The pedestrian involved suffered life-threatening injuries. The driver involved fled the scene. No description of the [&#8230;]",
+      "summary": "A man has died of his injuries after being struck by a vehicle in Newmarket on Monday evening, York police say. Officers were called to Aspenwood Drive and Yonge Street just before 6 p.m. for reports of a pedestrian struck. The pedestrian involved suffered life-threatening injuries. The driver involved fled the scene. No description of [&#8230;]",
       "link": "https://toronto.citynews.ca/2026/12/21/driver-allegedly-flees-the-scene-after-striking-pedestrian-in-newmarket-york-police/",
       "ts": "2026-12-21T23:45:31+00:00",
       "lat": 43.8075578,
@@ -99,18 +111,6 @@
       "lat": 43.8618,
       "lng": -79.8613,
       "location": "Caledon",
-      "approximate": true
-    },
-    {
-      "id": "news_cbc_9.7468899",
-      "source": "cbc",
-      "title": "Passenger dies, driver facing new charges after crash in downtown Toronto last Sunday: police",
-      "summary": "A 27-year-old woman has died after a crash in the city's downtown core last Sunday, Toronto police say.",
-      "link": "https://www.cbc.ca/news/canada/toronto/woman-dead-downtown-toronto-crash-9.7468899?cmp=rss",
-      "ts": "2026-12-19T19:07:51+00:00",
-      "lat": 43.6532,
-      "lng": -79.3832,
-      "location": "Downtown Toronto",
       "approximate": true
     }
   ]
