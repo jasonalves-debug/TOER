@@ -1,15 +1,39 @@
 {
-  "generated": "2026-12-23T01:47:21.171525+00:00",
+  "generated": "2026-12-23T08:30:20.158600+00:00",
   "source_status": {
     "citynews": "live",
     "cbc": "live"
   },
   "articles": [
     {
+      "id": "news_citynews_https://toronto.citynews.ca/?p=4986035",
+      "source": "citynews",
+      "title": "Pedestrian struck by vehicle in Richmond Hill",
+      "summary": "A pedestrian has suffered serious injuries after being struck by a vehicle in Richmond Hill. York police were called to Highway 7 East and Times Avenue just before 9 p.m. for reports of a collision. The pedestrian was taken to a trauma centre. The driver involved remained on the scene. Motorists are asked to avoid [&#8230;]",
+      "link": "https://toronto.citynews.ca/2026/12/22/pedestrian-struck-by-vehicle-in-richmond-hill-3/",
+      "ts": "2026-12-23T03:52:36+00:00",
+      "lat": 43.7167887,
+      "lng": -79.4472748,
+      "location": "Times Avenue",
+      "approximate": true
+    },
+    {
+      "id": "news_cbc_9.7472764",
+      "source": "cbc",
+      "title": "Natalie Spooner scores twice, Sceptres beat Sirens 4-2 in PWHL",
+      "summary": "Natalie Spooner scored twice, including with a short-handed go-ahead goal, as the Toronto Sceptres beat the New York Sirens 4-2 on Tuesday night in the Professional Women\u2019s Hockey League.",
+      "link": "https://www.cbc.ca/news/canada/toronto/hkn-sirens-sceptres-9.7472764?cmp=rss",
+      "ts": "2026-12-23T03:06:15+00:00",
+      "lat": 43.6896,
+      "lng": -79.4759,
+      "location": "York",
+      "approximate": true
+    },
+    {
       "id": "news_citynews_https://toronto.citynews.ca/?p=4985977",
       "source": "citynews",
       "title": "Man injured in collision involving motorcycle in Brampton",
-      "summary": "A man has been taken to hospital after a collision involving a motorcycle and a car in Brampton Tuesday evening. Peel police were called to Fairlawn Boulevard and Humber West Parkway around 5:15 p.m. The man was taken to hospital with serious injuries. Humber West is closed northbound at Castlemore Road as police investigate.",
+      "summary": "A man has been taken to hospital after a collision involving a motorcycle and a car in Brampton Tuesday evening. Peel police were called to Fairlawn Boulevard and Humber West Parkway around 5:15 p.m. The man was taken to hospital with serious injuries. Humber West was closed northbound at Castlemore Road but has since reopened.",
       "link": "https://toronto.citynews.ca/2026/12/22/man-injured-in-collision-involving-motorcycle-in-brampton/",
       "ts": "2026-12-23T00:17:30+00:00",
       "lat": 43.7315,
@@ -56,13 +80,25 @@
     {
       "id": "news_citynews_https://toronto.citynews.ca/?p=4985891",
       "source": "citynews",
-      "title": "4 injured in Scarborough crash, no service on portion of Line 5",
-      "summary": "Four people have minor injuries after a crash in Scarborough that has also shut down a portion of Line 5. The collision happened just before 4 p.m. at Eglinton and Warden avenues. Paramedics say four people were taken to hospital with minor injuries. There is no service on Line 5 Eglinton between Hakimi Lebovic and [&#8230;]",
+      "title": "4 injured in Scarborough crash",
+      "summary": "Four people have minor injuries after a crash in Scarborough that shut down a portion of Line 5. The collision happened just before 4 p.m. at Eglinton and Warden avenues. Paramedics say four people were taken to hospital with minor injuries. There was no service on Line 5 Eglinton between Hakimi Lebovic and Birchmount stations, [&#8230;]",
       "link": "https://toronto.citynews.ca/2026/12/22/4-injured-in-scarborough-crash-no-service-on-portion-of-line-5/",
       "ts": "2026-12-22T21:30:18+00:00",
       "lat": 43.7731,
       "lng": -79.2578,
       "location": "Scarborough",
+      "approximate": true
+    },
+    {
+      "id": "news_cbc_9.7471893",
+      "source": "cbc",
+      "title": "TTC to close parking lots at 2 North York stations",
+      "summary": "The Toronto Transit Commission is closing nearly 3,000 commuter parking lot spaces at two of its uptown Toronto stations over the next month.",
+      "link": "https://www.cbc.ca/news/canada/toronto/ttc-commuter-parking-lots-closing-9.7471893?cmp=rss",
+      "ts": "2026-12-22T19:45:54+00:00",
+      "lat": 43.7615,
+      "lng": -79.4111,
+      "location": "North York",
       "approximate": true
     },
     {
@@ -90,18 +126,6 @@
       "approximate": true
     },
     {
-      "id": "news_citynews_https://toronto.citynews.ca/?p=4985684",
-      "source": "citynews",
-      "title": "Toronto man charged after allegedly raising sword, making threats outside church",
-      "summary": "A 42-year-old Toronto man is facing multiple charges after allegedly raising a sword in the air and making threatening statements outside a church in the city&#8217;s east end. Toronto police say officers responded to reports of a person with a knife near Greenwood Avenue and Dundas Street East on Sunday, Dec. 20. Investigators allege the [&#8230;]",
-      "link": "https://toronto.citynews.ca/2026/12/22/toronto-man-charged-sword-church-arrest/",
-      "ts": "2026-12-22T16:13:25+00:00",
-      "lat": 43.6886358,
-      "lng": -79.3354579,
-      "location": "Greenwood Avenue",
-      "approximate": true
-    },
-    {
       "id": "news_cbc_9.7471554",
       "source": "cbc",
       "title": "Woman found dead after explosion at Richmond Hill believed to be encampment site: police",
@@ -116,25 +140,13 @@
     {
       "id": "news_cbc_9.7471246",
       "source": "cbc",
-      "title": "Man dead after being struck by vehicle in Newmarket hit and run, police say",
-      "summary": "A man is dead after he was struck by a vehicle in Newmarket on Monday, in what police say was a hit and run.",
+      "title": "Man, 71, dead after being struck by 2 vehicles in Newmarket, police say",
+      "summary": "A 71-year-old man is dead after he was struck by two vehicles in Newmarket on Monday and police say the second vehicle fled the scene.",
       "link": "https://www.cbc.ca/news/canada/toronto/pedestrian-fatal-newmarket-police-hit-and-run-9.7471246?cmp=rss",
       "ts": "2026-12-22T02:14:30+00:00",
       "lat": 44.0592,
       "lng": -79.4613,
       "location": "Newmarket",
-      "approximate": true
-    },
-    {
-      "id": "news_cbc_9.7470773",
-      "source": "cbc",
-      "title": "6 charged after series of carjackings, violent home invasions this spring, Peel police say",
-      "summary": "Six people have been charged and 38 charges have been laid following an investigation into a series of violent home invasions and carjackings this spring, Peel Regional Police say.",
-      "link": "https://www.cbc.ca/news/canada/toronto/peel-police-project-atlas-9.7470773?cmp=rss",
-      "ts": "2026-12-21T21:42:23+00:00",
-      "lat": 43.65,
-      "lng": -79.75,
-      "location": "Peel Region",
       "approximate": true
     },
     {
