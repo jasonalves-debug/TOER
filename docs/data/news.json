@@ -1,10 +1,22 @@
 {
-  "generated": "2026-12-26T18:41:30.501656+00:00",
+  "generated": "2026-12-26T22:28:27.972487+00:00",
   "source_status": {
     "citynews": "live",
     "cbc": "live"
   },
   "articles": [
+    {
+      "id": "news_citynews_https://toronto.citynews.ca/?p=4987345",
+      "source": "citynews",
+      "title": "Man seriously injured after being struck by York Region Transit bus in Richmond Hill",
+      "summary": "A man in his 70s has suffered serious injuries after being struck by a York Region Transit bus in Richmond Hill. Police say the incident occurred around 1:15 p.m. Saturday in the area of Yonge Street and May Avenue. A man in his 70s was taken to the hospital with serious injuries, according to investigators. [&#8230;]",
+      "link": "https://toronto.citynews.ca/2026/12/26/pedestrian-seriously-injured-after-being-struck-by-vehicle-in-richmond-hill-2/",
+      "ts": "2026-12-26T20:05:56+00:00",
+      "lat": 43.7445449,
+      "lng": -79.4068969,
+      "location": "Yonge Street",
+      "approximate": true
+    },
     {
       "id": "news_citynews_https://toronto.citynews.ca/?p=4987316",
       "source": "citynews",
@@ -90,18 +102,6 @@
       "approximate": true
     },
     {
-      "id": "news_citynews_https://toronto.citynews.ca/?p=4987133",
-      "source": "citynews",
-      "title": "No injuries after suspected e-bike fire\u00a0in Moss Park highrise",
-      "summary": "No injuries have been reported following a 2-alarm fire at a highrise in the Moss Park neighbourhood late Thursday night. Toronto Paramedics say they received a call for a 2-alarm residential fire at 285 Shuter Street around 11:49 p.m. There were no reported injuries, according to paramedics. Police say they suspect the fire was started [&#8230;]",
-      "link": "https://toronto.citynews.ca/2026/12/25/no-injuries-after-2-alarm-fire-in-moss-park-highrise/",
-      "ts": "2026-12-25T17:32:11+00:00",
-      "lat": 43.6546438,
-      "lng": -79.3697278,
-      "location": "Moss Park",
-      "approximate": true
-    },
-    {
       "id": "news_cbc_9.7474674",
       "source": "cbc",
       "title": "17-year-old charged, police searching for 3 suspects in Etobicoke home invasion",
@@ -123,18 +123,6 @@
       "lat": 43.6532,
       "lng": -79.3832,
       "location": "Downtown",
-      "approximate": true
-    },
-    {
-      "id": "news_cbc_9.7474338",
-      "source": "cbc",
-      "title": "65-year-old man charged after fatal Newmarket hit-and-run",
-      "summary": "A 65-year-man from Newmarket has been charged after allegedly failing to remain at the scene of a fatal collision on Monday that left a 71-year-old pedestrian dead.",
-      "link": "https://www.cbc.ca/news/canada/toronto/65-year-old-man-charged-newmarket-hit-and-run-9.7474338?cmp=rss",
-      "ts": "2026-12-24T15:48:46+00:00",
-      "lat": 44.0592,
-      "lng": -79.4613,
-      "location": "Newmarket",
       "approximate": true
     }
   ]
